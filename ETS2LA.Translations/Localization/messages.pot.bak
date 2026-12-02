@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ETS2LA\n"
-"POT-Creation-Date: 2026-11-10 14:59:53+0200\n"
-"PO-Revision-Date: 2026-11-10 14:59:53+0200\n"
+"POT-Creation-Date: 2026-11-18 13:09:47+0200\n"
+"PO-Revision-Date: 2026-11-18 13:09:48+0200\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -64,8 +64,8 @@ msgstr ""
 msgid "Legacy audio path detected: {0}"
 msgstr ""
 
-#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:186
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:165
+#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:186
 #, csharp-format
 msgid "Control with ID '{0}' not found for updating bindings."
 msgstr ""
@@ -90,10 +90,6 @@ msgstr ""
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:435
 msgid "Send log"
-msgstr ""
-
-#: ../../../ETS2LA.UI/Pages/Settings/Backup.razor:36
-msgid "Save to Cloud on Exit"
 msgstr ""
 
 #: ../../../ETS2LA.Game/Installation.cs:298
@@ -124,6 +120,11 @@ msgid ""
 "Decreases the current target speed by one step. If speed control and lane "
 "assist are off, this key acts like SET. Meaning it will set the current speed to "
 "speedlimit."
+msgstr ""
+
+#: ../../../ETS2LA.UI/Pages/Settings/Logs.razor:83
+#: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:43
+msgid "Logs"
 msgstr ""
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:269
@@ -191,7 +192,7 @@ msgstr ""
 msgid "Failed to enable dependency: {0}"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:69
+#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:70
 msgid "Main"
 msgstr ""
 
@@ -233,7 +234,7 @@ msgstr ""
 msgid "Successfully opened memory for output."
 msgstr ""
 
-#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:70
+#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:71
 msgid "Dashboard"
 msgstr ""
 
@@ -312,6 +313,7 @@ msgstr ""
 #: ../../../ETS2LA.UI/Pages/Home.razor:322
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:189
 #: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:194
+#: ../../../ETS2LA.UI/Pages/Settings/Logs.razor:104
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:418
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:433
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:442
@@ -490,17 +492,17 @@ msgid ""
 "When receiving a speedlimit of {0} {1}, we will set the speed to {2} {3}."
 msgstr ""
 
-#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:201
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:180
+#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:201
 #, csharp-format
 msgid "Control with ID '{0}' not found for updating axis behavior."
 msgstr ""
 
-#: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:46
+#: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:47
 msgid "Networking"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:57
+#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:53
 msgid ""
 "By clicking <span class=\"font-bold\">Continue</span>, you agree to the "
 "transfer of your possible account information to an international recipient."
@@ -652,8 +654,8 @@ msgstr ""
 msgid "Backend shutdown complete."
 msgstr ""
 
-#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:141
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:121
+#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:141
 #, csharp-format
 msgid "Control with ID '{0}' not found for event subscription."
 msgstr ""
@@ -665,13 +667,13 @@ msgid ""
 "recover accounts once they are created!</span>"
 msgstr ""
 
-#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:166
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:156
+#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:166
 #, csharp-format
 msgid "Unregistered control: {0} ({1})"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:83
+#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:84
 msgid "Contact Us"
 msgstr ""
 
@@ -790,7 +792,7 @@ msgstr ""
 msgid "Apparent plugin directory {0} does not exist."
 msgstr ""
 
-#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:71
+#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:72
 msgid "Visualization"
 msgstr ""
 
@@ -1102,8 +1104,8 @@ msgstr ""
 msgid "Game"
 msgstr ""
 
-#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:182
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:172
+#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:182
 #, csharp-format
 msgid "Updated bindings for control: {0} ({1}) to Device: {2}, Control: {3}"
 msgstr ""
@@ -1161,8 +1163,8 @@ msgid ""
 "with each message, <span class=\"text-text-l\">click to display</span>."
 msgstr ""
 
-#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:170
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:149
+#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:170
 #, csharp-format
 msgid "Control with ID '{0}' not found for unregistration."
 msgstr ""
@@ -1209,7 +1211,7 @@ msgstr ""
 msgid "Excluded Mods"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:76
+#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:77
 msgid "Manager"
 msgstr ""
 
@@ -1295,12 +1297,12 @@ msgstr ""
 msgid "Test Audio"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:82
+#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:83
 msgid "Wiki / FAQ"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:56
-#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:61
+#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:52
+#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:57
 msgid ""
 "By clicking <span class=\"font-bold\">Continue</span>, you agree to our "
 "Privacy Policy."
@@ -1518,11 +1520,11 @@ msgstr ""
 msgid "Following Distance"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:55
+#: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:56
 msgid "Check For Updates"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:48
+#: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:49
 msgid "Telemetry"
 msgstr ""
 
@@ -1551,7 +1553,7 @@ msgid_plural "found {0} nodes"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:54
+#: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:55
 msgid "Open Source"
 msgstr ""
 
@@ -1661,8 +1663,8 @@ msgstr ""
 msgid "Failed to read log file at '{0}': {1}"
 msgstr ""
 
-#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:197
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:186
+#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:197
 #, csharp-format
 msgid "Updated axis behavior for control: {0} ({1}) to {2}"
 msgstr ""
@@ -1673,10 +1675,11 @@ msgid "Disabled plugin: [bold]{0}[/]"
 msgstr ""
 
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/EnsureGameClosed.razor:52
-#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/ControlsStep.razor:48
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PluginStep.razor:57
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/OverlayStep.razor:27
-#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:51
+#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:47
+#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/ControlsStep.razor:48
+#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/SecondWebsiteNotice.razor:28
 #: ../../../ETS2LA.UI/Pages/Onboarding/Steps/SDKStep.razor:17
 msgid "Continue"
 msgstr ""
@@ -1704,7 +1707,7 @@ msgstr ""
 msgid "The plugin was enabled successfully."
 msgstr ""
 
-#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:40
+#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:36
 msgid ""
 "• If you create an account, we transfer your account information to an "
 "international recipient."
@@ -2032,6 +2035,10 @@ msgstr ""
 msgid "Loaded library plugin: [gray]{0}[/] from [gray]{1}[/]."
 msgstr ""
 
+#: ../../../ETS2LA.UI/Pages/Settings/Backup.razor:36
+msgid "Backup on Exit"
+msgstr ""
+
 #: ../../../ETS2LA.UI/Pages/Settings/Account/LoginFlow.razor:219
 msgid "Enter the OTP generated by your authenticator app."
 msgstr ""
@@ -2088,7 +2095,7 @@ msgid ""
 "last target speed was not set, this key acts like SET."
 msgstr ""
 
-#: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:47
+#: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:48
 msgid "Account"
 msgstr ""
 
@@ -2117,8 +2124,8 @@ msgstr ""
 msgid "kilometers per hour"
 msgstr ""
 
-#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:152
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:133
+#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:152
 #, csharp-format
 msgid "Control with ID '{0}' not found for event unsubscription."
 msgstr ""
@@ -2134,7 +2141,7 @@ msgid ""
 "information contained in this mod won't be available to ETS2LA."
 msgstr ""
 
-#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:84
+#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:85
 msgid "Chatbot"
 msgstr ""
 
@@ -2164,7 +2171,7 @@ msgstr ""
 msgid "Update to {0} from {1}"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:50
+#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:46
 msgid "Open Externally"
 msgstr ""
 
@@ -2184,7 +2191,7 @@ msgstr ""
 msgid "Restart"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:75
+#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:76
 msgid "Plugins"
 msgstr ""
 
@@ -2270,7 +2277,7 @@ msgstr ""
 msgid "Audio Settings"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:49
+#: ../../../ETS2LA.UI/Shared/Layouts/SettingsLayout.razor:50
 msgid "Backup"
 msgstr ""
 
@@ -2338,7 +2345,7 @@ msgid ""
 msgstr ""
 
 #: ../../../ETS2LA.UI/Pages/Home.razor:215
-#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:89
+#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:90
 msgid "Settings"
 msgstr ""
 
@@ -2408,6 +2415,12 @@ msgstr ""
 
 #: ../../../ETS2LA.Audio/AudioHandler.cs:222
 msgid "Audio playback canceled"
+msgstr ""
+
+#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/SecondWebsiteNotice.razor:24
+msgid ""
+"Our application is regularly stolen and cloned by vibe coders. If you have "
+"paid for access, you may have been scammed."
 msgstr ""
 
 #: ../../../ETS2LA.State/Units.cs:213
@@ -2492,7 +2505,7 @@ msgstr ""
 msgid "Game added"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:37
+#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:33
 msgid "Privacy Policy"
 msgstr ""
 
@@ -2560,8 +2573,8 @@ msgstr ""
 msgid "Target Speed: <span class=\"text-text-accent font-bold\">{0} {1}</span>"
 msgstr ""
 
-#: ../../../ETS2LA.Game/SDK/Navigation.cs:122
 #: ../../../ETS2LA.Game/SDK/ParkedVehicles.cs:108
+#: ../../../ETS2LA.Game/SDK/Navigation.cs:122
 #: ../../../ETS2LA.Game/SDK/Camera.cs:130
 #: ../../../ETS2LA.Game/SDK/Semaphores.cs:176
 #: ../../../ETS2LA.Game/SDK/Traffic.cs:159
@@ -2569,16 +2582,16 @@ msgstr ""
 msgid "Error initializing memory mapped file: {0}"
 msgstr ""
 
+#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/ControlsStep.razor:43
+#, csharp-format
+msgid "Assist Mode: <span class=\"text-text-accent font-bold\">{0}</span>"
+msgstr ""
+
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:204
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:212
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:217
 #, csharp-format
 msgid "Failed to load plugin from [gray]{0}[/]: {1}"
-msgstr ""
-
-#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/ControlsStep.razor:43
-#, csharp-format
-msgid "Assist Mode: <span class=\"text-text-accent font-bold\">{0}</span>"
 msgstr ""
 
 #: ../../../ETS2LA.UI/Pages/Help/Chatbot.razor:117
@@ -2604,8 +2617,8 @@ msgstr ""
 msgid "SET Behaviour"
 msgstr ""
 
-#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:133
 #: ../../../ETS2LA.Controls/Linux/SDL3ControlsBackend.cs:113
+#: ../../../ETS2LA.Controls/Windows/SharpDXControlsBackend.cs:133
 #, csharp-format
 msgid "Registered control: {0} [gray italic]({1})[/]"
 msgstr ""
@@ -2657,6 +2670,10 @@ msgid ""
 "font-bold\">Do not leave ETS2LA unattended, especially in multiplayer.</span>"
 msgstr ""
 
+#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/SecondWebsiteNotice.razor:23
+msgid "Scammer Notice"
+msgstr ""
+
 #: ../../../ETS2LA.Backend/PluginHandler/Handler.cs:442
 #, csharp-format
 msgid "Tried to enable {0}, but it was not found among loaded plugins."
@@ -2690,12 +2707,12 @@ msgstr ""
 msgid "Translated by:"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:55
-msgid "You have successfully logged out."
-msgstr ""
-
 #: ../../../ETS2LA.UI/Pages/Settings/SDK.razor:81
 msgid "This game was found at"
+msgstr ""
+
+#: ../../../ETS2LA.UI/Pages/Settings/Account/Account.razor:55
+msgid "You have successfully logged out."
 msgstr ""
 
 #: ../../../ETS2LA.UI/Pages/Settings/Data.razor:96
@@ -2851,7 +2868,7 @@ msgstr ""
 msgid "Final Disclaimer <span class=\"description\">1/2</span>"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:41
+#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:37
 msgid "• ETS2LA Developers, contact@ets2la.com, Poland."
 msgstr ""
 
@@ -2953,7 +2970,7 @@ msgstr ""
 msgid "No audio output device available"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:77
+#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:78
 msgid "Catalogue"
 msgstr ""
 
@@ -3027,7 +3044,7 @@ msgid ""
 "effect. Restart now?"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:81
+#: ../../../ETS2LA.UI/Shared/Layouts/MainLayout.razor:82
 msgid "Help"
 msgstr ""
 
@@ -3108,7 +3125,7 @@ msgstr ""
 msgid "And to those who've decided to remain anonymous!"
 msgstr ""
 
-#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:45
+#: ../../../ETS2LA.UI/Pages/Onboarding/Steps/PrivacyPolicyStep.razor:41
 msgid ""
 "We don't sell or transfer your personal data to any third parties, in fact, "
 "we don't even collect it. However, we are still obligated to display and "
